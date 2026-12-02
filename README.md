@@ -13,7 +13,7 @@ Works from the terminal and as a <b>Claude skill</b>.</p>
 AI slides usually look like AI slides: topic titles, five bullets and a stock icon. DeckForge is reverse-engineered from Gamma, Beautiful.ai, Presentations.AI, Pitch, Apple keynotes, McKinsey decks, Nancy Duarte and *Storytelling with Data*. It combines a **method** (storyline → layout → design → QA) with an **engine** that enforces it:
 
 - **Action titles** and an answer-first storyline (Pyramid Principle, SCQ, Duarte Sparkline).
-- **24 content-matched layouts**: bento cards, KPI hero, 2×2 matrix, TAM/SAM/SOM, pricing, team, timeline, video demo frame and more.
+- **23 content-matched layouts**: bento cards, KPI hero, 2×2 matrix, TAM/SAM/SOM, pricing, team, timeline, video demo frame and more.
 - **8 designed themes** on a 12-column grid with a locked type scale, one accent colour, depth and grain.
 - **Native editable PPTX.** Every text element is a real PowerPoint text box, and media are real pictures and movies.
 - **Web media.** `image_query` finds and downloads photos (Pexels, Unsplash, Openverse, Wikimedia) with credits. GIFs animate and MP4s play.
