@@ -1,0 +1,271 @@
+{
+ "theme": "consult",
+ "meta": {
+  "brand": "TEST · 2026"
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Board review",
+   "title": "Q3: retention *drove* all growth",
+   "subtitle": "What worked, what didn't, and the plan for Q4",
+   "split": false,
+   "pills": [
+    "Q3 FY26",
+    "Confidential"
+   ],
+   "notes": "n"
+  },
+  {
+   "layout": "agenda",
+   "title": "Agenda",
+   "items": [
+    "Headline results",
+    "What drove growth",
+    "Risks we see",
+    "Q4 plan and asks"
+   ],
+   "notes": "n"
+  },
+  {
+   "layout": "section",
+   "number": 1,
+   "title": "Headline results",
+   "subtitle": "Revenue, retention and margin",
+   "notes": "n"
+  },
+  {
+   "layout": "kpi",
+   "kicker": "Headline",
+   "title": "Net revenue retention hit a record high this quarter",
+   "value": "128%",
+   "label": "Net revenue retention, Q3 FY26",
+   "facts": [
+    {
+     "icon": "trending-up",
+     "text": "Up 14 pts year on year"
+    },
+    {
+     "icon": "users",
+     "text": "Churn fell to 1.8% a month"
+    },
+    {
+     "icon": "wallet",
+     "text": "Expansion revenue ₹3.1 Cr"
+    }
+   ],
+   "notes": "n"
+  },
+  {
+   "layout": "features",
+   "kicker": "Drivers",
+   "title": "Four product bets explain most of the lift",
+   "items": [
+    {
+     "icon": "bell-ring",
+     "head": "Churn alerts",
+     "body": "Flag at-risk accounts three weeks early"
+    },
+    {
+     "icon": "message-circle",
+     "head": "WhatsApp win-back",
+     "body": "One-tap offers with 31% response"
+    },
+    {
+     "icon": "layout-dashboard",
+     "head": "Owner dashboard",
+     "body": "Daily habit for 72% of owners"
+    },
+    {
+     "icon": "plug",
+     "head": "POS sync",
+     "body": "Zero manual data entry"
+    }
+   ],
+   "notes": "n"
+  },
+  {
+   "layout": "matrix",
+   "kicker": "Positioning",
+   "title": "We are the only player that is both simple and intelligent",
+   "matrix": {
+    "x_label": "Ease of use",
+    "y_label": "AI depth",
+    "quadrants": [
+     "Complex & smart",
+     "Our space",
+     "Legacy",
+     "Simple & dumb"
+    ],
+    "items": [
+     {
+      "label": "Us",
+      "x": 0.82,
+      "y": 0.84,
+      "us": true
+     },
+     {
+      "label": "Enterprise CRM",
+      "x": 0.22,
+      "y": 0.7
+     },
+     {
+      "label": "Punch cards",
+      "x": 0.75,
+      "y": 0.12
+     },
+     {
+      "label": "POS add-ons",
+      "x": 0.45,
+      "y": 0.35
+     }
+    ]
+   },
+   "takeaway": "Simplicity plus AI is an empty quadrant we can own.",
+   "notes": "n"
+  },
+  {
+   "layout": "chart",
+   "kicker": "Trend",
+   "title": "Monthly churn has fallen for six straight months",
+   "chart": {
+    "type": "line",
+    "categories": [
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep"
+    ],
+    "series": [
+     {
+      "name": "Churn",
+      "values": [
+       4.1,
+       3.6,
+       3.0,
+       2.5,
+       2.1,
+       1.8
+      ]
+     }
+    ],
+    "fmt": "%"
+   },
+   "takeaway": "Churn more than halved since alerts launched.",
+   "notes": "n"
+  },
+  {
+   "layout": "table",
+   "kicker": "Detail",
+   "title": "Every segment improved, led by cafés",
+   "columns": [
+    "Segment",
+    "Stores",
+    "NRR",
+    "Churn"
+   ],
+   "rows": [
+    [
+     "Cafés",
+     "412",
+     "*134%*",
+     "1.4%"
+    ],
+    [
+     "Salons",
+     "268",
+     "126%",
+     "1.9%"
+    ],
+    [
+     "Kirana",
+     "530",
+     "121%",
+     "2.2%"
+    ]
+   ],
+   "highlight_col": 2,
+   "source": "Internal billing data",
+   "notes": "n"
+  },
+  {
+   "layout": "image",
+   "kicker": "Field",
+   "title": "Owners use it *at the counter*, not at a desk",
+   "body": "Design for 10-second interactions.",
+   "bullets": [
+    {
+     "icon": "smartphone",
+     "text": "92% of sessions on mobile"
+    },
+    {
+     "icon": "clock",
+     "text": "Median session 11 seconds"
+    }
+   ],
+   "notes": "n",
+   "image_query": "shop owner using smartphone at counter"
+  },
+  {
+   "layout": "team",
+   "kicker": "Team",
+   "title": "Operators who have built retail tech before",
+   "people": [
+    {
+     "name": "Harjot Singh",
+     "role": "CEO",
+     "bio": "Founder, CLIXS agency"
+    },
+    {
+     "name": "Asha Verma",
+     "role": "CTO",
+     "bio": "Ex-Razorpay, payments infra"
+    },
+    {
+     "name": "Kabir Mehta",
+     "role": "Growth",
+     "bio": "Scaled 2 D2C brands"
+    }
+   ],
+   "notes": "n"
+  },
+  {
+   "layout": "chart",
+   "kicker": "Mix",
+   "title": "Cafés now make up half of revenue",
+   "chart": {
+    "type": "donut",
+    "categories": [
+     "Cafés",
+     "Salons",
+     "Kirana"
+    ],
+    "series": [
+     {
+      "name": "Rev",
+      "values": [
+       50,
+       30,
+       20
+      ]
+     }
+    ]
+   },
+   "takeaway": "Double down on F&B in Q4.",
+   "notes": "n"
+  },
+  {
+   "layout": "closing",
+   "title": "Approve the Q4 plan to reach 1,000 stores",
+   "actions": [
+    "Approve ₹40L growth budget",
+    "Hire 2 field sales leads",
+    "Launch Mumbai pilot"
+   ],
+   "contact": "ops@company.com",
+   "notes": "n"
+  }
+ ]
+}

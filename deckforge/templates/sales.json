@@ -1,0 +1,152 @@
+{
+ "theme": "electric",
+ "meta": {
+  "title": "Proposal",
+  "brand": "YOUR COMPANY · PROPOSAL"
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Proposal for ACME Retail",
+   "title": "Cut support costs *30%* in one quarter",
+   "subtitle": "A 90-day plan built around your team and your tools",
+   "pills": [
+    "Prepared for ACME",
+    "Dec 2026"
+   ],
+   "image_query": "modern retail store team",
+   "notes": "Open with their goal, not our product."
+  },
+  {
+   "layout": "statement",
+   "kicker": "Where you are",
+   "title": "Your team answers the *same 40 questions* 3,000 times a month.",
+   "body": "That is 60% of ticket volume, handled manually.",
+   "notes": "Use their numbers."
+  },
+  {
+   "layout": "stats",
+   "kicker": "Cost of the status quo",
+   "title": "Repetitive tickets cost ACME ₹1.8 Cr a year",
+   "stats": [
+    {
+     "value": "3,000",
+     "label": "repeat tickets / month"
+    },
+    {
+     "value": "11 min",
+     "label": "average handling time"
+    },
+    {
+     "value": "₹1.8 Cr",
+     "label": "annual cost"
+    }
+   ],
+   "source": "ACME helpdesk export (replace)",
+   "notes": "Numbers are placeholders."
+  },
+  {
+   "layout": "process",
+   "kicker": "The plan",
+   "title": "Three phases get you live in 90 days",
+   "steps": [
+    {
+     "icon": "search",
+     "head": "Audit",
+     "body": "Map top 40 intents"
+    },
+    {
+     "icon": "bot",
+     "head": "Automate",
+     "body": "AI answers in WhatsApp + web"
+    },
+    {
+     "icon": "line-chart",
+     "head": "Optimise",
+     "body": "Weekly tuning on real data"
+    }
+   ],
+   "notes": "Keep it simple."
+  },
+  {
+   "layout": "compare",
+   "kicker": "Options",
+   "title": "Automation beats hiring on cost and speed",
+   "left": {
+    "head": "Hire 6 agents",
+    "items": [
+     "₹54L / year",
+     "3 months to train",
+     "Doesn't scale with peaks"
+    ]
+   },
+   "right": {
+    "head": "Our platform",
+    "items": [
+     "₹18L / year",
+     "Live in 30 days",
+     "Scales instantly"
+    ]
+   },
+   "notes": "Let them see the gap."
+  },
+  {
+   "layout": "quote",
+   "quote": "We closed *40% more tickets* with the same team in the first month.",
+   "author": "Priya Nair",
+   "role": "Head of CX, sample customer",
+   "notes": "Use a real reference."
+  },
+  {
+   "layout": "pricing",
+   "kicker": "Investment",
+   "title": "Start small, scale when results show",
+   "tiers": [
+    {
+     "name": "Pilot",
+     "price": "₹2L",
+     "period": "one-time",
+     "for": "30-day pilot, 1 channel",
+     "features": [
+      "Top 10 intents",
+      "Weekly report"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "₹1.5L",
+     "period": "/mo",
+     "for": "All channels",
+     "features": [
+      "Top 40 intents",
+      "Live dashboard",
+      "Dedicated CSM"
+     ],
+     "featured": true
+    },
+    {
+     "name": "Enterprise",
+     "price": "Custom",
+     "for": "Multi-brand",
+     "features": [
+      "SSO & audit",
+      "SLA 99.9%"
+     ]
+    }
+   ],
+   "notes": "Recommend Growth."
+  },
+  {
+   "layout": "closing",
+   "kicker": "Next steps",
+   "title": "Start the pilot on *January 6*",
+   "actions": [
+    "Approve the pilot scope",
+    "Share helpdesk export",
+    "Kick-off call next week"
+   ],
+   "contact": "you@company.com",
+   "notes": "Ask for the decision."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deckforge"
+version = "2.0.0"
+description = "Agency-grade presentations from a JSON storyline: editable PPTX + PDF + HTML, Gamma/Pitch-level design."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Harjot Singh"}]
+requires-python = ">=3.9"
+dependencies = ["python-pptx>=0.6.23", "playwright>=1.40", "pillow>=9"]
+keywords = ["presentation", "pptx", "slides", "pitch deck", "ai", "claude", "skill"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Office/Business"]
+
+[project.urls]
+Homepage = "https://harjotsingh77.github.io/deckforge/"
+Repository = "https://github.com/harjotsingh77/deckforge"
+
+[project.scripts]
+deckforge = "deckforge.cli:main"
+
+[tool.setuptools]
+packages = ["deckforge"]
+
+[tool.setuptools.package-data]
+deckforge = ["templates/*.json", "SKILL.md"]

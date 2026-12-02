@@ -1,0 +1,325 @@
+{
+ "theme": "aurora",
+ "meta": {
+  "title": "Loyalty OS",
+  "brand": "LOYALTY OS · SEED 2026"
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Seed round · 2026",
+   "title": "Loyalty that *runs itself*",
+   "subtitle": "AI retention for the 60M small businesses that can't afford a CRM team.",
+   "pills": [
+    "₹2 Cr raise",
+    "20 pilot stores",
+    "Punjab → India"
+   ],
+   "byline": "Founder Name · founder@company.com",
+   "icon": "heart-handshake",
+   "notes": "One-line promise, pause, then problem."
+  },
+  {
+   "layout": "statement",
+   "kicker": "The problem",
+   "title": "Most first-time customers *never come back* — and the shop never finds out why.",
+   "body": "Big brands automate retention. A neighbourhood café can't.",
+   "notes": "Tell the café story."
+  },
+  {
+   "layout": "stats",
+   "kicker": "Why it matters",
+   "title": "Retention is the cheapest growth lever SMBs ignore",
+   "stats": [
+    {
+     "value": "5×",
+     "label": "cheaper to keep a customer than to win a new one",
+     "delta": "Illustrative"
+    },
+    {
+     "value": "68%",
+     "label": "of first-time visitors never return"
+    },
+    {
+     "value": "<10%",
+     "label": "of small shops run any loyalty program"
+    }
+   ],
+   "source": "Illustrative placeholders — verify before use",
+   "notes": "Placeholder numbers."
+  },
+  {
+   "layout": "cards",
+   "kicker": "How it works",
+   "title": "Three automations replace a full retention team",
+   "cards": [
+    {
+     "icon": "qr-code",
+     "tag": "Capture",
+     "head": "QR check-in builds the list",
+     "body": "No app. WhatsApp opt-in in five seconds at billing."
+    },
+    {
+     "icon": "brain-circuit",
+     "tag": "Predict",
+     "head": "AI spots who is about to churn",
+     "body": "Visit gaps and spend drops trigger a risk score.",
+     "highlight": true
+    },
+    {
+     "icon": "send",
+     "tag": "Win back",
+     "head": "Personal offers go out on autopilot",
+     "body": "Right message, right channel, right moment."
+    }
+   ],
+   "notes": "Left to right."
+  },
+  {
+   "layout": "media",
+   "kicker": "Product",
+   "title": "One dashboard shows who is slipping away — and wins them back",
+   "video": "media/demo.mp4",
+   "url": "app.loyaltyos.in/dashboard",
+   "bullets": [
+    {
+     "icon": "bell-ring",
+     "text": "Churn alerts 3 weeks before a regular disappears"
+    },
+    {
+     "icon": "message-circle",
+     "text": "One-tap WhatsApp win-back offers"
+    },
+    {
+     "icon": "indian-rupee",
+     "text": "Revenue saved, tracked per campaign"
+    }
+   ],
+   "notes": "Let the demo play for 5 seconds."
+  },
+  {
+   "layout": "chart",
+   "kicker": "Traction",
+   "title": "Pilot stores *tripled* repeat visits in four months",
+   "chart": {
+    "type": "bar",
+    "categories": [
+     "Month 1",
+     "Month 2",
+     "Month 3",
+     "Month 4"
+    ],
+    "series": [
+     {
+      "name": "Repeat visits",
+      "values": [
+       120,
+       180,
+       260,
+       390
+      ]
+     }
+    ],
+    "highlight": 3
+   },
+   "takeaway": "Repeat visits grew 3.2× with zero extra staff.",
+   "source": "Pilot data (sample)",
+   "notes": "Emphasise month 4."
+  },
+  {
+   "layout": "compare",
+   "kicker": "Why us",
+   "title": "We beat punch cards and enterprise CRMs on what SMBs need",
+   "left": {
+    "head": "Today's options",
+    "items": [
+     "Paper cards get lost",
+     "CRMs cost ₹50k+ a month",
+     "Need a marketing hire",
+     "No churn prediction"
+    ]
+   },
+   "right": {
+    "head": "Loyalty OS",
+    "items": [
+     "Zero-friction QR check-in",
+     "₹999 a month, flat",
+     "Runs on autopilot",
+     "AI churn alerts built in"
+    ]
+   },
+   "notes": "Customer lens."
+  },
+  {
+   "layout": "market",
+   "kicker": "Market",
+   "title": "A ₹12,000 Cr opportunity starting with 2M urban stores",
+   "levels": [
+    {
+     "name": "TAM",
+     "value": "₹12k Cr",
+     "note": "All Indian SMB retail & F&B"
+    },
+    {
+     "name": "SAM",
+     "value": "₹2.4k Cr",
+     "note": "Urban, digital-payment-ready"
+    },
+    {
+     "name": "SOM",
+     "value": "₹120 Cr",
+     "note": "5% of SAM in 5 years"
+    }
+   ],
+   "notes": "Illustrative."
+  },
+  {
+   "layout": "process",
+   "kicker": "Onboarding",
+   "title": "A store goes live in *under a day*",
+   "steps": [
+    {
+     "icon": "user-plus",
+     "head": "Sign up",
+     "body": "Five-minute onboarding"
+    },
+    {
+     "icon": "printer",
+     "head": "Print QR",
+     "body": "Counter stand shipped free"
+    },
+    {
+     "icon": "scan-line",
+     "head": "Collect",
+     "body": "Customers opt in at billing"
+    },
+    {
+     "icon": "sparkles",
+     "head": "Automate",
+     "body": "AI runs weekly campaigns"
+    }
+   ],
+   "notes": "Speed sells."
+  },
+  {
+   "layout": "quote",
+   "quote": "My regulars come back *twice as often* and I didn't change a thing.",
+   "author": "Harpreet Kaur",
+   "role": "Café owner, pilot customer (sample)",
+   "notes": "Real testimonial goes here."
+  },
+  {
+   "layout": "gallery",
+   "kicker": "In the wild",
+   "title": "Built for the counters where *loyalty is won*",
+   "items": [
+    {
+     "image": "media/dashboard.png",
+     "head": "Owner dashboard",
+     "body": "Live retention metrics"
+    },
+    {
+     "gif": "media/demo.gif",
+     "head": "Animated insights",
+     "body": "Numbers update in real time"
+    },
+    {
+     "image_query": "indian cafe counter qr code payment",
+     "head": "At the counter",
+     "body": "QR check-in at billing"
+    }
+   ],
+   "notes": "Real store photos go here."
+  },
+  {
+   "layout": "timeline",
+   "kicker": "Roadmap",
+   "title": "From 20 pilots to 1,000 stores in 18 months",
+   "current": 0,
+   "events": [
+    {
+     "when": "Q1",
+     "head": "Pilot",
+     "body": "20 stores in Punjab"
+    },
+    {
+     "when": "Q2",
+     "head": "Launch",
+     "body": "Self-serve onboarding"
+    },
+    {
+     "when": "Q4",
+     "head": "Scale",
+     "body": "300 stores, 3 cities"
+    },
+    {
+     "when": "Q6",
+     "head": "Expand",
+     "body": "1,000 stores"
+    }
+   ],
+   "notes": "Tie to raise."
+  },
+  {
+   "layout": "pricing",
+   "kicker": "Business model",
+   "title": "Simple SaaS pricing that undercuts every alternative",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "₹999",
+     "period": "/mo",
+     "for": "Single store",
+     "features": [
+      "QR check-in",
+      "WhatsApp campaigns",
+      "Basic insights"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "₹2,499",
+     "period": "/mo",
+     "for": "Up to 5 stores",
+     "features": [
+      "Everything in Starter",
+      "AI churn alerts",
+      "Auto win-back offers"
+     ],
+     "featured": true
+    },
+    {
+     "name": "Chain",
+     "price": "Custom",
+     "for": "Unlimited stores",
+     "features": [
+      "Everything in Growth",
+      "API & POS sync",
+      "Dedicated success"
+     ]
+    }
+   ],
+   "notes": "Growth is the hero."
+  },
+  {
+   "layout": "showcase",
+   "kicker": "Vision",
+   "title": "Every neighbourhood shop, *as smart as a big brand*",
+   "body": "Retention used to need a team. Now it needs a QR code.",
+   "image_query": "small shop owner india smiling",
+   "notes": "Pause on the image."
+  },
+  {
+   "layout": "closing",
+   "kicker": "The ask",
+   "title": "Raising *₹2 Cr* to put loyalty on autopilot for 1,000 stores",
+   "actions": [
+    "Book a 20-min demo this week",
+    "Intro us to two retail operators",
+    "Join the seed round"
+   ],
+   "contact": "founder@company.com  ·  loyaltyos.in",
+   "notes": "Clear ask, then stop."
+  }
+ ]
+}

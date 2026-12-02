@@ -1,0 +1,112 @@
+{
+ "theme": "ivory",
+ "meta": {
+  "title": "Lecture",
+  "brand": "COURSE · WEEK 3"
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Week 3 · Marketing",
+   "title": "Why customers *come back*",
+   "subtitle": "The science of retention in four ideas",
+   "image_query": "customers in a cafe",
+   "notes": "Hook: ask who has a favourite café."
+  },
+  {
+   "layout": "statement",
+   "kicker": "Question",
+   "title": "Why do you return to *one café* and never the one next door?",
+   "notes": "Take 3 answers from the room."
+  },
+  {
+   "layout": "features",
+   "kicker": "Four ideas",
+   "title": "Retention rests on four forces",
+   "items": [
+    {
+     "icon": "heart",
+     "head": "Habit",
+     "body": "Repeated cues build routines"
+    },
+    {
+     "icon": "gift",
+     "head": "Reward",
+     "body": "Variable rewards hold attention"
+    },
+    {
+     "icon": "users",
+     "head": "Belonging",
+     "body": "People return where they are known"
+    },
+    {
+     "icon": "shield-check",
+     "head": "Trust",
+     "body": "Consistency lowers risk"
+    }
+   ],
+   "notes": "One minute each."
+  },
+  {
+   "layout": "chart",
+   "kicker": "Evidence",
+   "title": "Most of a shop's revenue comes from returning customers",
+   "chart": {
+    "type": "bar",
+    "categories": [
+     "1st visit",
+     "2nd",
+     "3rd",
+     "4th+"
+    ],
+    "series": [
+     {
+      "name": "Share of revenue",
+      "values": [
+       18,
+       14,
+       16,
+       52
+      ]
+     }
+    ],
+    "fmt": "%",
+    "highlight": 3
+   },
+   "takeaway": "Regulars are worth more than everyone else combined.",
+   "source": "Illustrative",
+   "notes": "Replace with a cited study."
+  },
+  {
+   "layout": "compare",
+   "kicker": "Common mistakes",
+   "title": "Discounts alone don't build loyalty",
+   "left": {
+    "head": "Myth",
+    "items": [
+     "Bigger discount = more loyalty",
+     "Points cards for everyone"
+    ]
+   },
+   "right": {
+    "head": "Reality",
+    "items": [
+     "Recognition beats discounts",
+     "Personal offers to the right few"
+    ]
+   },
+   "notes": "Discuss."
+  },
+  {
+   "layout": "closing",
+   "kicker": "Practice",
+   "title": "Design a loyalty idea for your favourite shop",
+   "actions": [
+    "Pick one force",
+    "Sketch the customer moment",
+    "Share in 5 minutes"
+   ],
+   "notes": "Group exercise."
+  }
+ ]
+}

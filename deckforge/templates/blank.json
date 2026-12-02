@@ -1,0 +1,56 @@
+{
+ "theme": "aurora",
+ "meta": {
+  "title": "My deck",
+  "brand": "BRAND · 2026"
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Context",
+   "title": "Your big *promise*",
+   "subtitle": "One line on who it's for and why it matters",
+   "notes": "..."
+  },
+  {
+   "layout": "statement",
+   "kicker": "Problem",
+   "title": "State the problem as a sentence with *stakes*",
+   "notes": "..."
+  },
+  {
+   "layout": "cards",
+   "kicker": "Solution",
+   "title": "Three pillars deliver the outcome",
+   "cards": [
+    {
+     "icon": "zap",
+     "head": "Pillar one",
+     "body": "Proof in one line"
+    },
+    {
+     "icon": "target",
+     "head": "Pillar two",
+     "body": "Proof in one line",
+     "highlight": true
+    },
+    {
+     "icon": "rocket",
+     "head": "Pillar three",
+     "body": "Proof in one line"
+    }
+   ],
+   "notes": "..."
+  },
+  {
+   "layout": "closing",
+   "kicker": "The ask",
+   "title": "Ask for one *specific* decision",
+   "actions": [
+    "Action one",
+    "Action two"
+   ],
+   "notes": "..."
+  }
+ ]
+}
