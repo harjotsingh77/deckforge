@@ -373,9 +373,14 @@ class R:
             stat = f'<div class="t num" style="font-size:{120 if hero else 84}px;margin-top:auto;{"" if c.get("highlight") else "color:var(--accent)"}">{esc(c["stat"])}</div>' if c.get("stat") else ""
             ic = f'<div class="chip{" solid" if not c.get("highlight") and hero else ""}" style="{ "background:rgba(255,255,255,.2);color:var(--on-accent)" if c.get("highlight") else ""}">{icon(c.get("icon"), 46)}</div>' if c.get("icon") else ""
             tag = f'<div class="tag t" style="{mcol}">{esc(c["tag"])}</div>' if c.get("tag") else ""
+            # fill the empty middle: ghost index + oversized line-icon watermark + soft spotlight (Pitch/Linear style)
+            wm_col = "rgba(255,255,255,.16)" if c.get("highlight") else rgba(s.t["accent"], .16 if s.t["dark"] else .12)
+            ghost = f'''<div style="position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none"><div style="position:absolute;right:-34px;top:50%;transform:translateY(-62%);color:{wm_col};pointer-events:none">{icon(c.get("icon") or "sparkles", 300 if n <= 3 else 220, 1)}</div>
+               <div class="num" style="position:absolute;left:48px;top:{150 if n <= 3 else 130}px;font-size:{150 if n <= 3 else 104}px;color:transparent;-webkit-text-stroke:1.5px {"rgba(255,255,255,.35)" if c.get("highlight") else rgba(s.t["accent"], .35)};pointer-events:none">{j+1:02d}</div>
+               <div style="position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 0%,{"rgba(255,255,255,.18)" if c.get("highlight") else rgba(s.t["accent"], .10)},transparent 60%);pointer-events:none"></div></div>''' if not stat else ""
             cells += f'''<div class="card fit" style="{span}{bg}padding:48px;display:flex;flex-direction:column;gap:20px">
-               {'<div class="hl"></div>' if hero and not c.get("highlight") else ""}
-               <div style="display:flex;justify-content:space-between;align-items:flex-start">{ic}{tag}</div>
+               {ghost}{'<div class="hl"></div>' if hero and not c.get("highlight") else ""}
+               <div style="display:flex;justify-content:space-between;align-items:flex-start;position:relative;z-index:2">{ic}{tag}</div>
                <div class="t h3" style="{"font-size:52px;" if hero else "font-size:44px;"}{ "color:var(--on-accent);" if c.get("highlight") else ""}{"margin-top:auto;" if not stat else ""}">{md(c["head"])}</div>
                {f'<div class="t p" style="{mcol}">{md(c["body"])}</div>' if c.get("body") else ""}{stat}</div>'''
         inner = f'''<div class="wrap">{s.header(d)}<div class="body" style="display:grid;grid-template-columns:{gc};grid-template-rows:{gr};gap:26px">{cells}</div></div>{s.foot(i, d)}'''
